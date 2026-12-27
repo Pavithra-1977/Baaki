@@ -1,0 +1,11 @@
+{
+  "name": "baaki",
+  "version": "1.0.0",
+  "description": "An AI agent that finds what your last job still owes you",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.25.0" }
+}
