@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baaki: find what your last job still owes you</title>
+<meta name="description" content="Lost your job? Baaki reads your papers, finds unpaid dues and writes the letter to HR.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700&family=Anek+Latin:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <button class="brand" id="home" type="button"><img src="icon.svg" alt="" width="30" height="30"><span>Baaki</span></button>
+  <div class="lang" role="group" aria-label="Language / भाषा">
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="hi" lang="hi">हिन्दी</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer id="foot"></footer>
+<div id="live" class="sr" role="status"></div>
+<noscript>Baaki needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
